@@ -13,6 +13,7 @@ async function Fetch() {
 
 export default async function Post() {
   const posts = await Fetch();
+  
   return (
 
     <div>
